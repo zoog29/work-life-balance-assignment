@@ -1,0 +1,2 @@
+PASS: 50,195 records; 30,150 employees; 28,441 core; 27,521 hours; 26,612 mediation. Four weighted rates and Model 3 key coefficients match.
+PASS: Full analysis rerun from original SHA-256 matched 13 CSV files and summary.json; 100 observed groups, 24 scenario estimates and 576 contrasts reproduced. Numerical comparison rtol=1e-8, atol=1e-10.
